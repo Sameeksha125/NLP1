@@ -1,0 +1,6 @@
+Data Preparation(Preprocessing):
+Tokenization:Breaking down text into smaller units(token) such as word,phrases,subword units.
+lowercasing:Converting all text to lowercase for uniformity.
+stopword removal:Elimination common words(e.g, "the,""is,""and")
+Punctuation removal:removing Punctuation marks.
+
